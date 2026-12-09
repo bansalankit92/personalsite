@@ -18,7 +18,7 @@ interface Props {
 const props = Astro.props;
 
 const url = `${site.url}/`;
-const image = `${site.url}/jpg/ankit.png`;
+const image = `${site.url}/jpg/ankit.jpg`;
 const personId = `${url}#person`;
 
 const pageTitle = props.title ?? site.title;
@@ -26,7 +26,7 @@ const pageDescription = props.description ?? site.description;
 const pageOgDescription = props.ogDescription ?? props.description ?? site.ogDescription;
 const pageKeywords = props.keywords ?? site.keywords;
 const pageUrl = props.path ? `${site.url}${props.path}` : url;
-const ogImage = props.image ?? { url: image, width: 782, height: 661, alt: 'Ankit Bansal, Senior Software Engineer' };
+const ogImage = props.image ?? { url: image, width: 800, height: 800, alt: 'Ankit Bansal, Senior Software Engineer' };
 const isHome = !props.path;
 
 // Structured data for search engines (schema.org), generated from the same content as the page.

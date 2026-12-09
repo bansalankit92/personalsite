@@ -26,7 +26,7 @@ export const profile = {
   careerStart: '2015-09-23',
   location: 'Pune - 412101',
   email: 'contact@ankitbansal.dev',
-  photo: 'ankit2.jpeg',
+  photo: 'ankit.jpg',
   resume: '/docs/Ankit_Bansal_SSE_Resume_11_yrs_exp.pdf',
   booking: 'https://cal.com/ankitbansal/30min',
   github: 'https://github.com/bansalankit92',
@@ -54,7 +54,7 @@ export const socials: { name: string; href: string; icon: SocialIcon }[] = [
   { name: 'HackerRank', href: 'https://www.hackerrank.com/bansal_ankit92', icon: 'hackerrank' },
   { name: 'HackerEarth', href: 'https://www.hackerearth.com/@bansal.ankit92', icon: 'hackerearth' },
   { name: 'X', href: 'https://x.com/ankeetbansal', icon: 'x' },
-  { name: 'Instagram', href: 'https://www.instagram.com/ankeetbansal/', icon: 'instagram' },
+  { name: 'Instagram', href: 'https://www.instagram.com/ankitbansal2712/', icon: 'instagram' },
 ];
 
 export const quotes = {
